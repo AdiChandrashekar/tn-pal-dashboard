@@ -1,7 +1,11 @@
 # TN PAL dashboard mockup
 
-HTML version of the monitoring dashboard mockup for the Tamil Nadu PAL (personalised adaptive learning) scale-up: the state overview with the five programme KPIs, minutes-per-week trend by class, active student rate by district, and the follow-up queue.
+Interactive mockup of the monitoring dashboard for the Tamil Nadu PAL (personalised adaptive learning) scale-up, with generated data for 5,000 schools in 413 blocks across all 38 districts.
 
 Live page: https://adichandrashekar.github.io/tn-pal-dashboard/
 
-Single self-contained `index.html`, no build step. All figures are illustrative and school names are placeholders.
+Pages: state overview, districts, blocks, schools (each with drill-down), follow-up queue, labs and maintenance, report an issue, learning outcomes, reports and exports. Year (2027-28 to 2029-30), subject and language switches work on every page; Export downloads the current view as CSV.
+
+All figures, school names and codes are illustrative. Regenerate the data with `python scripts/generate_data.py`.
+
+Emblem: Seal of Tamil Nadu, from Wikimedia Commons.
